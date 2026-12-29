@@ -1,0 +1,23 @@
+name: DailyPulse
+options:
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  DailyPulse:
+    type: application
+    platform: iOS
+    sources: [DailyPulse/Sources]
+    scheme: {}
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.dailypulse.tracker
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+    info:
+      path: DailyPulse/Info.plist
+      properties:
+        CFBundleDisplayName: DailyPulse
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
